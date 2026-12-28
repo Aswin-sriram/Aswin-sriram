@@ -54,7 +54,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aswinsrirams/"><img src="./assets/connect-linkedin.svg" width="32%" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/aswinsriram-s/"><img src="./assets/connect-linkedin.svg" width="32%" alt="LinkedIn"/></a>
   <a href="mailto:aswinsriram268@gmail.com"><img src="./assets/connect-email.svg" width="32%" alt="Email"/></a>
   <a href="https://aswin-sriram.github.io/build-a-game-lab/"><img src="./assets/connect-demo.svg" width="32%" alt="Live demo"/></a>
 </p>

@@ -191,7 +191,7 @@ RESEARCH = {
 }
 
 CONNECT = [
-    ("linkedin", "LinkedIn", "/in/aswinsrirams", CYAN),
+    ("linkedin", "LinkedIn", "/in/aswinsriram-s", CYAN),
     ("email", "Email", "aswinsriram268@gmail.com", GREEN),
     ("demo", "Live demo", "Build-a-Game Lab", CYAN),
 ]
